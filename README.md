@@ -7,11 +7,15 @@
 - I write code that works. Eventually. Somewhere between “why isn’t this working?” and “why is this working?”, things usually get done.
 
 ## My Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,js,html,css,fastapi,nodejs,sqlite,mongodb,docker,gcp,firebase,linux,bash,git&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,html,css,js,ts,react,next,tailwind,fastapi,nodejs,sqlite,mongodb,docker,gcp,firebase,linux,bash,git,vscode&theme=dark)](https://skillicons.dev)
 
-**Also familiar with**: Async programming, API integration (REST, GraphQL), Web scraping and automation
+**Also familiar with**: 
+- Async programming
+- API integration (REST)
+- Web scraping and automation
+- Systems Administration
 
----
 
-## Get in touch
-- Discord: adh1thya1
+## Get in touch!
+
+[![Discord Presence](https://lanyard.cnrad.dev/api/1185874697225773066)](https://discord.com/users/1185874697225773066)
